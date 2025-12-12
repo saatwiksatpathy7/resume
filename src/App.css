@@ -1,0 +1,427 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --sidebar-bg: #2c3e50;
+  --sidebar-text: #ecf0f1;
+  --sidebar-accent: #3498db;
+  --main-bg: #ffffff;
+  --text-primary: #2c3e50;
+  --text-secondary: #34495e;
+  --text-muted: #7f8c8d;
+  --border: #e0e0e0;
+  --accent: #3498db;
+  --accent-light: #e8f4f8;
+  --link: #3498db;
+  --project-bg: #f8f9fa;
+}
+
+body {
+  font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f5f5f5;
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.container {
+  min-height: 100vh;
+  padding: 0;
+}
+
+.resume-wrapper {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: var(--main-bg);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 320px;
+  background-color: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.sidebar-content {
+  padding: 40px 30px;
+  position: sticky;
+  top: 0;
+}
+
+.profile-section {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--sidebar-accent);
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.profile-section h1 {
+  font-size: 1.8em;
+  color: var(--sidebar-text);
+  margin-bottom: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.profile-title {
+  color: var(--sidebar-accent);
+  font-size: 0.95em;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.sidebar-section {
+  margin-bottom: 35px;
+}
+
+.sidebar-section:last-child {
+  margin-bottom: 0;
+}
+
+.sidebar-section h2 {
+  font-size: 1.1em;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--sidebar-accent);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+  font-weight: 600;
+}
+
+.contact-item {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact-label {
+  font-size: 0.75em;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--sidebar-accent);
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.contact-value {
+  font-size: 0.9em;
+  color: var(--sidebar-text);
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.contact-value a {
+  color: var(--sidebar-text);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-value a:hover {
+  color: var(--sidebar-accent);
+  text-decoration: underline;
+}
+
+.skills-group {
+  margin-bottom: 20px;
+}
+
+.skills-group h3 {
+  font-size: 0.85em;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--sidebar-accent);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.skills-group p {
+  font-size: 0.9em;
+  color: var(--sidebar-text);
+  line-height: 1.6;
+}
+
+.personal-item {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.personal-label {
+  font-size: 0.75em;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--sidebar-accent);
+  font-weight: 600;
+}
+
+.personal-value {
+  font-size: 0.9em;
+  color: var(--sidebar-text);
+}
+
+/* Main Content */
+.resume-content {
+  flex: 1;
+  padding: 50px 50px;
+  background-color: var(--main-bg);
+}
+
+.resume-section {
+  margin-bottom: 40px;
+}
+
+.resume-section:last-child {
+  margin-bottom: 0;
+}
+
+.resume-section h2 {
+  font-size: 1.4em;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-primary);
+  margin-bottom: 25px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid var(--accent);
+  font-weight: 700;
+  position: relative;
+}
+
+.resume-section h2::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background-color: var(--accent);
+}
+
+/* Career Objective */
+.career-objective {
+  color: var(--text-secondary);
+  font-size: 1em;
+  line-height: 1.8;
+  margin-top: 10px;
+  padding: 20px;
+  background-color: var(--accent-light);
+  border-left: 4px solid var(--accent);
+  border-radius: 4px;
+}
+
+/* Education */
+.education-item {
+  margin-bottom: 25px;
+  padding-left: 20px;
+  border-left: 3px solid var(--accent);
+  position: relative;
+}
+
+.education-item::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 5px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  border: 3px solid var(--main-bg);
+}
+
+.item-header h3 {
+  font-size: 1.1em;
+  color: var(--text-primary);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.item-subheader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.item-subheader p {
+  color: var(--text-secondary);
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+.date {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  font-weight: 500;
+}
+
+.cgpa {
+  color: var(--text-secondary);
+  font-size: 0.95em;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+/* Projects */
+.project-item {
+  margin-bottom: 30px;
+  padding: 25px;
+  background-color: var(--project-bg);
+  border-radius: 8px;
+  border-left: 4px solid var(--accent);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.project-item:last-child {
+  margin-bottom: 0;
+}
+
+.project-item h3 {
+  font-size: 1.15em;
+  color: var(--text-primary);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.project-tech {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  font-style: italic;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.project-item ul {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.project-item li {
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+/* Achievements and Extra Curricular */
+.achievements-list {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.achievements-list li {
+  margin-bottom: 12px;
+  color: var(--text-secondary);
+  font-size: 0.95em;
+  line-height: 1.7;
+  position: relative;
+  padding-left: 20px;
+}
+
+.achievements-list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .resume-wrapper {
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    width: 100%;
+  }
+  
+  .sidebar-content {
+    position: relative;
+    padding: 30px 20px;
+  }
+  
+  .resume-content {
+    padding: 30px 25px;
+  }
+  
+  .profile-img {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .profile-section h1 {
+    font-size: 1.5em;
+  }
+}
+
+@media (max-width: 600px) {
+  .resume-content {
+    padding: 25px 20px;
+  }
+  
+  .item-subheader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .project-item {
+    padding: 20px 15px;
+  }
+  
+  .resume-section h2 {
+    font-size: 1.2em;
+  }
+}
+
+@media print {
+  body {
+    background-color: white;
+  }
+  
+  .resume-wrapper {
+    box-shadow: none;
+    max-width: 100%;
+  }
+  
+  .sidebar {
+    width: 280px;
+  }
+  
+  .project-item:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  
+  .resume-section {
+    page-break-inside: avoid;
+  }
+}
